@@ -20,6 +20,7 @@ We tested 10+ tools. These are the top contenders based on **Free Tier Generosit
 | GetMunch | 0 Mins (Paid only) | $49 | Yes | Trend Analysis |
 | 2Short.ai | 15 Mins / mo | $9.90 | Yes | YouTube URL only |
 | Klap | 1 Video / mo | $29 | Yes | Basic Clipping |
+| LumiClip | 180 Min / mo | $9.99 | Yes | Basic Clipping / captions |
 
 ---
 
@@ -62,6 +63,11 @@ Munch focuses heavily on "Virality Scores" and trend matching.
 A simple, web-based tool for quick YouTube links.
 *   **Pros:** Fast, simple interface.
 *   **Cons:** Very limited subtitle styles, heavily watermarked on the free plan, cannot upload raw files (must be YouTube link).
+
+### 3. LumiClip.ai
+Lumiclip focuses on accurate auto reframe and highlight moment finding.
+*   **Pros:** Connects with keyword trends.
+*   **Cons:** Free tier. $9.99/mo for individual creators.
 
 ---
 
