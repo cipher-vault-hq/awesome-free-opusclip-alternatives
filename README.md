@@ -19,6 +19,7 @@ We tested 10+ tools. These are the top contenders based on **Free Tier Generosit
 | 🥉 OpusClip | 60 Mins / mo | $29 | Yes | High Polish / Captions |
 | GetMunch | 0 Mins (Paid only) | $49 | Yes | Trend Analysis |
 | 2Short.ai | 15 Mins / mo | $9.90 | Yes | YouTube URL only |
+| [LunarClip](https://lunarclip.com/) | 5 clips at signup | From $3.49 | Yes on Free | Local clipping on Windows |
 | Klap | 1 Video / mo | $29 | Yes | Basic Clipping |
 
 ---
